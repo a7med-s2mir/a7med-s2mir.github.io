@@ -282,8 +282,8 @@ em{font-style:normal;color:var(--gold)}
 .art-frame img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:50%}
 @keyframes spin{to{transform:rotate(1turn)}}
 /* orbit: one even ring of every language, hugging the portrait */
-.hero-art{--r1:232px;container-type:size}
-@supports (container-type:size){.hero-art{--r1:59.2cqw}}
+.hero-art{--r1:240px;container-type:size}
+@supports (container-type:size){.hero-art{--r1:61.2cqw}}
 .orbit{position:absolute;inset:0;z-index:2;pointer-events:none}
 .orbit-halo{
   position:absolute;left:50%;top:50%;
@@ -518,8 +518,8 @@ em{font-style:normal;color:var(--gold)}
 /* ---------- responsive ---------- */
 @media(max-width:1024px){
   .hero-in{grid-template-columns:1fr;gap:38px;justify-items:start}
-  .hero-art{width:min(66vw,290px);justify-self:center;order:-1;margin:0 0 44px;--r1:175px}
-  @supports (container-type:size){.hero-art{--r1:60.3cqw}}
+  .hero-art{width:min(66vw,290px);justify-self:center;order:-1;margin:0 0 44px;--r1:178px}
+  @supports (container-type:size){.hero-art{--r1:61.2cqw}}
   .chip{height:22px;padding:0 8px;font-size:10px}
   .about-grid{grid-template-columns:1fr}
   .links{grid-template-columns:repeat(2,1fr)}
@@ -535,13 +535,14 @@ em{font-style:normal;color:var(--gold)}
   .sec-title{font-size:clamp(1.65rem,7vw,2.4rem)}
   .foot-in{justify-content:center;text-align:center}
   .foot-nav{justify-content:center}
-  .hero-art{width:min(62vw,250px);margin-bottom:40px;--r1:148px}
-  @supports (container-type:size){.hero-art{--r1:59.2cqw}}
-  .chip{height:22px;padding:0 8px;font-size:clamp(7.6px,2.15vw,9px);letter-spacing:0}
+  .hero-art{width:min(62vw,250px);margin-bottom:40px;--r1:153px}
+  @supports (container-type:size){.hero-art{--r1:61.2cqw}}
+  .chip{height:22px;padding:0 8px;font-size:clamp(7.2px,2.05vw,8.6px);letter-spacing:0}
 }
 @media(max-width:380px){
-  .hero-art{--r1:117px}
-  .chip{height:20px;padding:0 6px;font-size:7px}
+  .hero-art{--r1:127px}
+  @supports (container-type:size){.hero-art{--r1:64cqw}}
+  .chip{height:18px;padding:0 5px;font-size:6.5px}
 }
 @media(max-width:420px){
   .links{grid-template-columns:1fr}
