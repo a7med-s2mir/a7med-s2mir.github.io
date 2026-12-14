@@ -653,3 +653,18 @@ a:focus-visible,button:focus-visible{outline-color:var(--gold-2)}
   .h-title{font-size:clamp(2.15rem,9vw,3rem);line-height:1.1}
   .proj:hover{transform:none}
 }
+
+/* skills pills: one shape, one line, isolated direction */
+.skills{align-items:stretch;gap:10px}
+.skills li{
+  display:inline-flex;align-items:center;justify-content:center;
+  flex:0 0 auto;white-space:nowrap;min-height:40px;
+  padding:9px 18px;border-radius:14px;font-size:13.5px;line-height:1.2;
+}
+.skills li bdi{direction:ltr;unicode-bidi:isolate}
+.strip-track span{direction:ltr;unicode-bidi:isolate}
+.tech li,.pj .tech li{direction:ltr;unicode-bidi:isolate}
+@media(max-width:520px){
+  .skills{gap:8px}
+  .skills li{min-height:38px;padding:8px 14px;font-size:13px;border-radius:12px}
+}
