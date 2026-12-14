@@ -668,3 +668,23 @@ a:focus-visible,button:focus-visible{outline-color:var(--gold-2)}
   .skills{gap:8px}
   .skills li{min-height:38px;padding:8px 14px;font-size:13px;border-radius:12px}
 }
+
+/* ---------- consistency pass: one radius scale, one chip shape, one gap ---------- */
+:root{--r-card:18px;--r-chip:10px;--gap-grid:clamp(14px,2vw,24px);--pad-card:clamp(18px,2.2vw,26px)}
+
+.proj,.link-card,.gal-item,.social-card,.pj{border-radius:var(--r-card)}
+.badge,.tech li,.skills li,.pj .tech li{border-radius:var(--r-chip)}
+.tech li,.pj .tech li{font-size:11.5px;padding:5px 11px;line-height:1.3}
+.skills li{font-size:13px;padding:8px 15px;min-height:38px}
+.proj-body,.pj{padding:var(--pad-card)}
+.link-card{padding:var(--pad-card)}
+.social-card{padding:var(--pad-card)}
+.work-grid,.links,.gal,.pj-grid,.social-grid{gap:var(--gap-grid)}
+.social-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));max-width:none}
+.sec-head{margin-bottom:clamp(28px,4vw,48px)}
+.mail,.btn,.nav-cta,.pj-btn{border-radius:12px}
+.sc-btn,.proj-link{border-radius:12px}
+@media(max-width:640px){
+  .social-card{flex-wrap:wrap;gap:14px}
+  .sc-btn{margin-inline-start:0;width:100%;justify-content:center}
+}
